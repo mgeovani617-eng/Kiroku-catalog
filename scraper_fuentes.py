@@ -1,3 +1,4 @@
+import base64
 import re
 from typing import Any
 from urllib.parse import urljoin, urlparse
@@ -120,6 +121,21 @@ class LatAnimeScraper(BaseAnimeScraper):
         episodes.sort(key=lambda item: float(item["episode"]))
         return episodes
 
+    def _decode_possible_base64(self, value: str) -> str:
+        val = (value or "").strip()
+        if not val:
+            return ""
+        if val.startswith(("http://", "https://", "//")):
+            return "https:" + val if val.startswith("//") else val
+        try:
+            padded = val + "=" * (-len(val) % 4)
+            decoded = base64.b64decode(padded).decode("utf-8", errors="ignore").strip()
+            if decoded.startswith(("http://", "https://", "//")):
+                return "https:" + decoded if decoded.startswith("//") else decoded
+        except Exception:
+            pass
+        return ""
+
     def get_servers(self, episode_url: str) -> list[dict[str, Any]]:
         try:
             html = self.fetch_html(episode_url)
@@ -132,10 +148,10 @@ class LatAnimeScraper(BaseAnimeScraper):
         seen: set[tuple[str, str]] = set()
 
         for iframe in soup.select("iframe[src], iframe[data-src]"):
-            src = (iframe.get("src") or iframe.get("data-src") or "").strip()
-            if not src:
+            raw = (iframe.get("src") or iframe.get("data-src") or "").strip()
+            full_src = self._decode_possible_base64(raw) or (urljoin(episode_url, raw) if raw else "")
+            if not full_src.startswith("http"):
                 continue
-            full_src = urljoin(episode_url, src)
             server_name = (
                 iframe.get("data-server")
                 or iframe.get("title")
@@ -151,29 +167,45 @@ class LatAnimeScraper(BaseAnimeScraper):
                     "server": server_name,
                     "url": full_src,
                     "type": self._infer_server_type(full_src),
-                    "lang": self._infer_lang(f"{server_name} {full_src} {html[:400]}", default="lat"),
+                    "lang": self._infer_lang(f"{server_name} {full_src} {episode_url}", default="lat"),
                 }
             )
 
-        for el in soup.select("[data-embed], [data-video], [data-url]"):
-            raw_url = (
-                el.get("data-embed") or el.get("data-video") or el.get("data-url") or ""
+        for el in soup.select("[data-player], [data-embed], [data-video], [data-url], [data-src]"):
+            raw = (
+                el.get("data-player")
+                or el.get("data-embed")
+                or el.get("data-video")
+                or el.get("data-url")
+                or el.get("data-src")
+                or ""
             ).strip()
-            if not raw_url.startswith("http"):
+            decoded_url = self._decode_possible_base64(raw)
+            if not decoded_url:
                 continue
-            name = (el.get_text(" ", strip=True) or el.get("data-server") or "Servidor").strip()
-            key = (name.lower(), raw_url)
+            name = (el.get_text(" ", strip=True) or el.get("data-server") or el.get("title") or "Servidor").strip()
+            key = (name.lower(), decoded_url)
             if key in seen:
                 continue
             seen.add(key)
             servers.append(
                 {
                     "server": name,
-                    "url": raw_url,
-                    "type": self._infer_server_type(raw_url),
-                    "lang": self._infer_lang(f"{name} {raw_url}", default="lat"),
+                    "url": decoded_url,
+                    "type": self._infer_server_type(decoded_url),
+                    "lang": self._infer_lang(f"{name} {decoded_url} {episode_url}", default="lat"),
                 }
             )
+
+        if not servers:
+            data_attrs = []
+            for tag in soup.find_all(True):
+                for attr, val in tag.attrs.items():
+                    if attr.startswith("data-") and isinstance(val, str) and len(val) > 8:
+                        data_attrs.append(f"{attr}={val[:40]}")
+                if len(data_attrs) >= 12:
+                    break
+            print(f"[DEBUG] LatAnime 0 servers en {episode_url}. Muestras data-*: {data_attrs[:12]}")
 
         return servers
 
