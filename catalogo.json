@@ -2,12 +2,11 @@
   "_ayuda": "Catálogo de la app: lo genera el scraper (animes_objetivo.json + metadatos de AniList + episodios/servidores extraídos). Por anime: id (único) · anilistId (opcional) · title · altTitles[] · cover · banner · synopsis · genres[] (en inglés, como AniList) · format (TV, MOVIE, OVA…) · status (FINISHED, RELEASING…) · source (latanime | gogoanime) · url (página del anime en la fuente) · active (false = oculto) · updatedAt (fecha ISO). Por episodio: episode (número) · title · pageUrl (página del episodio) · servers[] -> { server, url, type (embed | mp4 | hls), lang (sub | lat) }.",
   "animes": [
     {
-      "id": "ejemplo-anime",
+      "id": "frieren",
       "anilistId": 154587,
-      "title": "Anime de ejemplo",
+      "title": "Frieren: Beyond Journey’s End",
       "altTitles": [
         "Sousou no Frieren",
-        "Frieren: Beyond Journey’s End",
         "葬送のフリーレン",
         "Frieren at the Funeral",
         "장송의 프리렌",
@@ -24,9 +23,9 @@
       "format": "TV",
       "status": "FINISHED",
       "source": "latanime",
-      "url": "https://latanime.org/anime/ejemplo",
+      "url": "https://latanime.org/anime/sousou-no-frieren",
       "active": true,
-      "updatedAt": "2026-12-17T07:10:14.000Z",
+      "updatedAt": "2026-12-17T07:17:48.000Z",
       "episodes": []
     }
   ]
