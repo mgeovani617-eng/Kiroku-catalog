@@ -1,0 +1,38 @@
+{
+  "_ayuda": "Catálogo de la app: lo genera el scraper (animes_objetivo.json + metadatos de AniList + episodios/servidores extraídos). La app también acepta el formato viejo de episodios ({ n, url, title, season }): esa url pasa a ser un servidor «Directo» en sub. Por anime: id (único) · anilistId (opcional) · title · altTitles[] · cover · banner · synopsis · genres[] (en inglés, como AniList) · format (TV, MOVIE, OVA…) · status (FINISHED, RELEASING…) · source (latanime | gogoanime) · url (página del anime en la fuente) · active (false = oculto) · updatedAt (fecha ISO). Por episodio: episode (número) · title · pageUrl (página del episodio; último recurso de reproducción) · servers[] → { server (nombre), url (enlace playable https), type (embed | mp4 | hls), lang (sub | lat) }. Un anime puede venir SIN episodios o con servers vacíos: la app lo muestra y avisa «sin episodios/servidores» sin romperse. Orden de reproducción en la app: servidores del episodio en el idioma elegido → servidores genéricos de src/config/sources.json → pageUrl como embed.",
+  "animes": [
+    {
+      "id": "ejemplo-anime",
+      "anilistId": 154587,
+      "title": "Anime de ejemplo",
+      "altTitles": ["Nombre alternativo (opcional)"],
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-gHSraOSa0nBG.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
+      "synopsis": "Escribe aquí la sinopsis. Borra este ejemplo y deja que el scraper genere el archivo.",
+      "genres": ["Fantasy", "Adventure"],
+      "format": "TV",
+      "status": "FINISHED",
+      "source": "latanime",
+      "url": "https://latanime.org/anime/ejemplo",
+      "active": true,
+      "updatedAt": "2026-12-17T00:00:00.000Z",
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Episodio 1",
+          "pageUrl": "https://TU-SITIO/anime/ejemplo/1",
+          "servers": [
+            { "server": "Latanime", "url": "https://TU-SITIO/embed/episodio-1", "type": "embed", "lang": "lat" },
+            { "server": "Mega", "url": "https://TU-SITIO/episodio-1.mp4", "type": "mp4", "lang": "sub" }
+          ]
+        },
+        {
+          "episode": 2,
+          "title": "Episodio 2",
+          "pageUrl": "https://TU-SITIO/anime/ejemplo/2",
+          "servers": []
+        }
+      ]
+    }
+  ]
+}
