@@ -1,24 +1,26 @@
 import re
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
 
 class BaseAnimeScraper:
-    def __init__(self, base_url: str, timeout: int = 15) -> None:
+    def __init__(self, base_url: str, timeout: int = 20) -> None:
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout
         self.session = requests.Session()
         self.session.headers.update(
             {
                 "User-Agent": (
-                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "Mozilla/5.0 (Linux; Android 14; Mobile) "
                     "AppleWebKit/537.36 (KHTML, like Gecko) "
-                    "Chrome/124.0.0.0 Safari/537.36"
+                    "Chrome/124.0.0.0 Mobile Safari/537.36"
                 ),
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
                 "Accept-Language": "es-MX,es;q=0.9,en;q=0.8",
+                "Referer": self.base_url + "/",
             }
         )
 
@@ -30,9 +32,9 @@ class BaseAnimeScraper:
 
     @staticmethod
     def _extract_ep_number(text: str, fallback: int) -> int | float:
-        match = re.search(r"(?:episodio|episode|ep\.?|cap\.?)\s*(\d+(?:\.\d+)?)", text, re.I)
+        match = re.search(r"(?:episodio|episode|ep\.?|cap\.?)\s*[-_:]?\s*(\d+(?:\.\d+)?)", text, re.I)
         if not match:
-            match = re.search(r"(\d+(?:\.\d+)?)", text)
+            match = re.search(r"(?:^|[-_/])(\d+(?:\.\d+)?)(?:$|[-_/?#])", text)
         if not match:
             return fallback
         val = float(match.group(1))
@@ -56,7 +58,7 @@ class BaseAnimeScraper:
 
 
 class LatAnimeScraper(BaseAnimeScraper):
-    def __init__(self, timeout: int = 15) -> None:
+    def __init__(self, timeout: int = 20) -> None:
         super().__init__(base_url="https://latanime.org", timeout=timeout)
 
     def get_episodes(self, anime_url: str) -> list[dict[str, Any]]:
@@ -69,6 +71,7 @@ class LatAnimeScraper(BaseAnimeScraper):
         soup = BeautifulSoup(html, "html.parser")
         seen_urls: set[str] = set()
         episodes: list[dict[str, Any]] = []
+        anime_path = urlparse(anime_url).path.rstrip("/").lower()
 
         for link in soup.select("a[href]"):
             href = (link.get("href") or "").strip()
@@ -76,13 +79,27 @@ class LatAnimeScraper(BaseAnimeScraper):
                 continue
 
             abs_url = urljoin(anime_url, href)
-            if abs_url in seen_urls:
+            parsed = urlparse(abs_url)
+            low_full = abs_url.lower()
+            low_path = parsed.path.rstrip("/").lower()
+
+            if abs_url in seen_urls or low_path == anime_path:
                 continue
 
-            if "/ver/" in abs_url or "episodio" in abs_url.lower():
+            label = " ".join(link.get_text(" ", strip=True).split())
+            low_label = label.lower()
+
+            looks_like_ep = (
+                "/ver/" in low_path
+                or "episodio" in low_full
+                or "episode" in low_full
+                or bool(re.search(r"(?:episodio|episode|ep\.?|cap\.?)\s*\d+", low_label, re.I))
+                or (anime_path and low_path.startswith(anime_path + "-") and re.search(r"-\d+$", low_path))
+            )
+
+            if looks_like_ep:
                 seen_urls.add(abs_url)
-                label = " ".join(link.get_text(" ", strip=True).split())
-                ep_num = self._extract_ep_number(label or abs_url, len(episodes) + 1)
+                ep_num = self._extract_ep_number(f"{label} {low_path}", len(episodes) + 1)
                 episodes.append(
                     {
                         "episode": ep_num,
@@ -91,6 +108,14 @@ class LatAnimeScraper(BaseAnimeScraper):
                         "servers": [],
                     }
                 )
+
+        if not episodes:
+            sample_hrefs = [
+                (a.get("href") or "").strip()
+                for a in soup.select("a[href]")
+                if (a.get("href") or "").strip().startswith("http")
+            ][:15]
+            print(f"[DEBUG] LatAnime 0 episodios en {anime_url}. Ejemplos de links: {sample_hrefs}")
 
         episodes.sort(key=lambda item: float(item["episode"]))
         return episodes
@@ -154,7 +179,7 @@ class LatAnimeScraper(BaseAnimeScraper):
 
 
 class GogoAnimeScraper(BaseAnimeScraper):
-    def __init__(self, timeout: int = 15) -> None:
+    def __init__(self, timeout: int = 20) -> None:
         super().__init__(base_url="https://anitaku.io", timeout=timeout)
 
     def get_episodes(self, anime_url: str) -> list[dict[str, Any]]:
