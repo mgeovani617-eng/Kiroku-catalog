@@ -25,235 +25,3489 @@
       "source": "latanime",
       "url": "https://latanime.org/anime/frieren-mas-alla-del-final-del-viaje-latino",
       "active": true,
-      "updatedAt": "2026-12-17T08:30:50.000Z",
+      "updatedAt": "2026-12-17T09:01:43.000Z",
       "episodes": [
         {
           "episode": 1,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 1",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-1",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/cb4ghd7lm79x",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!uctQVDDB!p11dvFA9R0rdtpUdOe9eFh1F8ARw1Q9p0Ck8RJfaIuA",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/1kmpe6i7kxhx",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/zrdkl6add234",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/z1kvzgqgbx9v7q",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/YWA8E94ly1QxGmM",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/cfghhdidaddm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-lxv8c6igq34s.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-2-1698438035.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 2,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 2",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-2",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/o8ciujdzjexm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://mega.nz/embed/#!SQMBnYSC!TxnxkQ1bTkxPSP1udvHHKLOkKebyXJgNz-dL3pZ7o4c",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/3w7sh5k0bekz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/q8r1sjcz8avz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/7k3npq1gadp00e8",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/LQm9OXZBzdKx1lg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/uxa84saj83ws",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-1641s8rm65gy.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-3-1698438090.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 3,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 3",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-3",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/anohmx2grrsp",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!3ccGiRRJ!XsRz_zmqoW2erZhpjm1vXqpXSm9IT4Vp7wbuE6hs52k",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/wgb81rmampkd",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/locvnoauzgml",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/r6nj9n9lujgkml",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/dNjgOlAZz2V59Wn",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/8aju7eixbviy",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-7f166a15wgz1.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-4-1698438367.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 4,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 4",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-4",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/wxibka68viif",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!DctHgajY!Z6B89lHzelgBo3SiBUeen6M0aCniDfMsG76xWX27lls",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/gox0nkiml7ph",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/bci4lsnkl3wu",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/9wvdqkrgc331k6w",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/3Q0lxBq1gJM5j1J",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/mjzsnneuh9hy",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-y455nosbz3sl.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-5-1699041525.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 5,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 5",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-5",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/b52emqrh5lz8",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!Kd0n0CRC!t5YjAcWsTBRGPYD4fdRxkfO6PTZxEyX5AU1_8W6C3Xs",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/nwocry9l1s5c",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/au302u5iet4h",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/el1m01rxsqe1pm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://listeamed.net/e/ZMVoEroLlPBO9Pa",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/mtmr8mlvuqhl",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-wxqac6h1area.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-6-1699649235.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 6,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 6",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-6",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/7pvt07xuz8b9",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!rd1nGLSA!JqDN9XcSU2ahpfdqI6Sx9muh1sKtZ_uH9DnWZrstrEY",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/bh7xvogp2r6n",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/rmwd4k8w9y9i",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/z1kvzkeqtv9r4",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/njJYOdZlz28xe9o",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/seqrlcu5w8b1",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-js3n01cdqfjt.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-7-1700255509.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 7,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 7",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-7",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/2t433k9hmtsf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!GNcF3B5J!BquwCPtDRg0Q54Gz_Hqkp5rsLQ8l0wkLL_zxpTiIOo8",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vide0",
+              "url": "https://vide0.net/e/prs0tfuvhjbf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvdoo.com/e/p7dl98qltwwr",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/q1pw9pz0czj47v",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "listeamed",
+              "url": "https://listeamed.net/e/edVqE4MRwnMOYWm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/n9do2upa6drr",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-h8qdlol90u49.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-8-1700858825.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 8,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 8",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-8",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/gpl9ypwkhpwj",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/of806y5vnzif",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-lwv1mo32rh6r.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "http://ok.ru/videoembed/8148850903774",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://vembed.net/e/qA3WOmmzggOKkz4",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-7z0gv64twdjq.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/ve76yp8qjmnd",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-9-1701463961.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 9,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 9",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-9",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/m45dlpn8ifoe",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/sezgpenqpytr",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-i3wdo66bysmb.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "http://ok.ru/videoembed/8169085471454",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vembed",
+              "url": "https://vembed.net/e/wP2050d7Pa5dmy7",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-ohl1636uku9x.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/k890zbzs09qc",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-10-1702148827.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 10,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 10",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-10",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/pinmwiwvaz6f",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/n9z6p3qxp88j",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-bcb9q8efb788.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8188209531614",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vembed",
+              "url": "https://vembed.net/e/m7WJxgrR6d5BzeQ",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-zg3g61fbfd1f.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/obvhmfcs016n",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-11-1702673116.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 11,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 11",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-11",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/a2wogtf88q2x",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/gk7e4mqng547",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-lr4j3jhgbjef.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8206973536990",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-j32lxl71nv0s.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "vembed",
+              "url": "https://vembed.org/v/edVqE4b0nM5YWmQ",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/myhx2c6obofv",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-12-1703277944.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 12,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 12",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-12",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/6pltw5408xk0",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/4vqqckkd1dab",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-t3i3vdjp4nf7.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8226533149406",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-1g7z68j8qh87.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/e028E6AvRRxYAvq",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/vn37ssgl79dm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-13-1704487419.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 13,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 13",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-13",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/p8ilnb4q5rle",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/3oic8hbj7dmk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-ypvk22iexbp9.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8273463741150",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/LQm9OX4LmRO1lgB",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-mf2fb2wplnzb.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/stkqagaxn1zo",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-14-1705092158.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 14,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 14",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-14",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/ifr16cetx577",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/tw9eb59ckfm5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-6ge8st1oymd1.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8293511465694",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-e9ya4l410pdf.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/0udv4oul30w0",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-15-1705697973.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 15,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 15",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-15",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/942c17hw2su9",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/19ei54g14yy9",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-8s93f8w72blo.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8314292275934",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-i413f1lku9bv.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/89xt0wgeo6ky",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-16-1706302529.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 16,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 16",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-16",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/o66zzjgv97ry",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/ja083kq6b763",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-4c9wq21vir2g.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8336976906974",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/LQm9OXRgbKx1lgB",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-4wq7fed59mu5.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/k4s649lonr9v",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-17-1706317164.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 17,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 17",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-17",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/ng6yj3y33gdd",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/euxh4ntrg6eh",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "uqload",
+              "url": "https://uqload.io/embed-70n4ee93715v.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8337175808734",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/l4vexvAbBG58B9k",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-imb2iz2q51jn.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/t217qb56s2sy",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-18-1706907031.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 18,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 18",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-18",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/75naqyf94phi",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/dcfpmtx5pfzk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8357744216798",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://embedv.net/e/VqbX539nVoEQzpl",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/c2frof80p12d",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-19-1707511770.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 19,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 19",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-19",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/de0rpo7kpxwb",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/dmcreodjruwk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8377698159326",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/LQm9OXNNP3Px1lg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/iyvwrhymp2ix",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-69g331zoembp.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-20-1708116599.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 20,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 20",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-20",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/v192kyhvfx6b",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/nddrt6or21fi",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8397995772638",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/l4vexvDg3JoO8B9",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-00satqnhaets.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/wrncbaoxmmcx",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-21-1708722423.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 21,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 21",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-21",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/62xj9pxvrg74",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/3pdgpf9b0n85",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8418870364894",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/njJYOd3ZAnvEe9o",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-ix0bcw27p4n6.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/tfgqsc15ea72",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-22-1709327165.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 22,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 22",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-22",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/vjl088z36yuf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/hjws2o7iaqgr",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8438350744286",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/PKN4OwnYDjQEDLj",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-0zsrjw5nhhfu.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/tx926dk0n0ph",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-23-1709931309.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 23,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 23",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-23",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/ki7e8ys2i9iz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/npfo6bgy6tkz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8460541889246",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/edVqE4rGg745YWm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-kl9isefatfig.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/rhasupfve1tk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "fembed2",
+              "url": "https://asnwish.com/38icdbosugrq",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-24-1710533312.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 24,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 24",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-24",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/4roh3dx2d223",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/c59cbph16dvp",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8480691587806",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "embedv",
+              "url": "https://embedv.net/e/qA3WOmGajJ9xKkz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-apakf04o5ziq.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/a9e51raovyuf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-25-1711138490.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 25,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 25",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-25",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/n694ftau1dts",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/22jcigsbcsx2",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8501215431390",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "bembed",
+              "url": "https://bembed.net/e/JzkPxznQK3yxbyd",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-sqqyw50qzfyj.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/3o476taveirq",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-26-1711742317.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 26,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 26",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-26",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/xpkay06te54v",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/kkgc7fisn2je",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8518677826270",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-nncigky0gw2i.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/69ss3es241m1",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-27-1712346597.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 27,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 27",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-27",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/qlyduhyq6olb",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/ibqky020kz3x",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8537181981406",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "bembed",
+              "url": "https://bembed.net/e/njJYOd3mKKqEe9o",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-xn826pqzro7p.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/3ne2hmgjdnrv",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-28-1712951961.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 28,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 28",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-28",
-          "servers": []
+          "servers": [
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/5qk9hertxh9i",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "doodstream",
+              "url": "https://doodstream.com/e/w6vqt2fcap56",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "ok",
+              "url": "https://ok.ru/videoembed/8556724095710",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "yourupload",
+              "url": "https://www.yourupload.com/embed/8yDf7jkuUl3F",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "bembed",
+              "url": "https://bembed.net/e/nyg9EKDeXojObk4",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-ls5mxg5d8f45.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulustream",
+              "url": "https://lulustream.com/e/vi6jps9tz46q",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-29-1770397852.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 29,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 29",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-29",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/6vtekcvpvz6x",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/x4r5c4htu37c",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-6kxgryj3j8sb",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/wcffv2lv92jh",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!p7JVXSwT!TrOY4PqfpMRPwMfXtlTC9pz1-N7UuXmzxRcfVl1HPPE",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvid.com/e/x8scwex10yt1",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/q19lmkpra4z18j",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/dg7brakrvfia",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-yjpru7jjjcxq.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-30-1770997054.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 30,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 30",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-30",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/hjj2ki1dnb2q",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/f3tjiyvd9p3y",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-lz7vfq06kvn7",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/xmq3x4ca36tf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!vdc2kKZS!AZDaiodHq1wn6nnzXeotc-S6pJgYTermqK4G1-Gz4dg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvid.com/e/7afczh6hfoh4",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mxdrop",
+              "url": "https://mxdrop.to/e/l7q74qgqikd8jk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/31ovfr95izwl",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-7e74nqu4wa27.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-31-1771640157.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 31,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 31",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-31",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/wnete3ycns2k",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "filemoon",
+              "url": "https://filemoon.sx/e/0s6lqrwt9tzv",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-sj0b1sic4i5v",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/0oz91qkyn928",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!3MFywLbA!AAydPxJTNaG9Ao1X7rN8Q4HLMtRLC_U2vk6XaKhmLe8",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "lulu",
+              "url": "https://luluvid.com/e/wmlq510kblp2",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/qyhpgex9bkqh",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-xbxf4o3boj4u.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/f/pj9e1473hjn7e8",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-32-1772211786.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 32,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 32",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-32",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/691sqhf5c725",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://byse.sx/e/8wewok2jkdnk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-w035t6a52c6s",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/mah171516fmn",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!ErA2lYZI!wQQmrcgYKh9rVEL4Kf0yCB4dw5kM7a9JgxXMCuLJ9BY",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/7cindvqvjfcw",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-te13e6dq9eh7.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/f/r694mxl6i76ljm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-33-1772812334.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 33,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 33",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-33",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/or8z08l6krfn",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://byse.sx/e/jk3tbzdx21ml",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-98cromddqj1d",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/x5jj3lndpx4w",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!5jwFUS4L!fAyIQkd9r9JqzCQHDGFKKGaFUIcSgL0tImPtEuvyhF0",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/uy7higeasgh6",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-bl2wjx3pris5.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/vkzokd7rt1d7nv",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-34-1774035035.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 34,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 34",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-34",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/nlqoe21b2n17",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://byse.sx/e/isrk8r09znz1",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-phhyzqi7ufnz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/98kv7o11nfdb",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!CHoDCQzb!5Rk35sF0d8FpDxcZCA3dLrilu3k0o9JYtDFho3wcA78",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/8lqnrdd9hozo4w",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/euzoyhlqjur6",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-fh3dyi97p231.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-35-1774633774.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 35,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 35",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-35",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/cmjzmik6aukk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://byse.sx/e/joai9xjgot53",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-4wi2c8qaafnv",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!ODo0kABA!tb7TLqAMTB2UM9BTeSYM5RO9IEwGa9AwQtUZnz96fWY",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/l7q0pnkksqddoxk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/mxwompq2hqcj",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-pnack6mkjgpo.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-36-1775236041.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 36,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 36",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-36",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/21q81hc1d1z0",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://bysekoze.com/e/rtwz11mh8vzd",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-3ln5iekge1gf",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/8bjdiwrw810z",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!e9RjyQiY!xjrgSJl6b4vYZwp3agVx9Z3qGafvqm6CR67Fek7V26s",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/jdzrw6j7u79d7do",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/xeqvlazshnk5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-jzt5ha0i5m38.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-37-1775834849.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 37,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 37",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-37",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/v7u0hg5hzf37",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://bysekoze.com/e/lm701xoh51sh",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-6dgpx0f50m9w",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/ulfjfqg6ea4g",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/nl184nz9bzkrz",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/7vskikdvx87h",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-o8jqscl5io0f.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/frieren-mas-alla-del-final-del-viaje-latino-38-1776440360.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         },
         {
           "episode": 38,
           "title": "Frieren: Más allá del final del viaje Latino - Capítulo 38",
           "pageUrl": "https://latanime.org/ver/frieren-mas-alla-del-final-del-viaje-latino-episodio-38",
-          "servers": []
+          "servers": [
+            {
+              "server": "dsvplay",
+              "url": "https://dsvplay.com/e/3mnvwcgriolk",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "byse",
+              "url": "https://bysekoze.com/e/l0jbmxqssgni",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "hexload",
+              "url": "https://hexload.com/embed-48aiiyd1k8sm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "savefiles",
+              "url": "https://savefiles.com/e/atd13iovow1y",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mega",
+              "url": "https://mega.nz/embed/#!93cVWIzT!W7vpjP2Jd4OTA53PkOU9OY6izAPlJuz--eXhmM1PvUw",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mixdrop",
+              "url": "https://mixdrop.top/e/xwlgoegwul8mkdm",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "voe",
+              "url": "https://voe.sx/e/nhof53fvkquc",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "mp4upload",
+              "url": "https://www.mp4upload.com/embed-3jepal1lgl7h.html",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/kill-me-baby.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gotoubun-no-hanayome-la-pelicula-1666469456.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/assets/img/serie/episodio/sakura-card-captor-pelicula-2-castellano-1-1700697371.jpg",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/koikoihime.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/ASMRADMINPORTADA.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            },
+            {
+              "server": "Servidor",
+              "url": "https://latanime.org/thumbs/portada/gleipnir.jpg?v=1.5",
+              "type": "embed",
+              "lang": "lat"
+            }
+          ]
         }
       ]
     }
