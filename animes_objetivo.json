@@ -1,0 +1,13 @@
+{
+  "_ayuda": "Lista curada de animes que procesa el scraper (Python). Campos por anime: id (único) · anilistId (opcional; con él la app trae portada/sinopsis de AniList mientras el scraper no genere el catálogo) · title · source («latanime» o «gogoanime») · url (página del anime en esa fuente) · active (false = el scraper no lo procesa y la app no lo muestra). Este archivo va DENTRO del APK (como la copia local de catalogo.json): los animes que aún no llegaron a catalogo.json se muestran como pendientes, sin episodios, sin romper nada.",
+  "animes": [
+    {
+      "id": "ejemplo-anime",
+      "anilistId": 154587,
+      "title": "Anime de ejemplo",
+      "source": "latanime",
+      "url": "https://latanime.org/anime/ejemplo",
+      "active": true
+    }
+  ]
+}
